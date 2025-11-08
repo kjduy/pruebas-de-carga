@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Node
+node_modules/
+
+# K6 / test outputs
+reports/
+reports/*
+k6-output/
+
+# Environment / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs and temporary
+*.log
+tmp/
+*.tmp
+
+# Misc
+*.swp

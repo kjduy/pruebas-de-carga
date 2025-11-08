@@ -1,0 +1,29 @@
+Hallazgos y Conclusiones
+
+1. Hallazgos:
+
+a) Sistema y red
+- Los recursos del sistema no se vieron afectados, sin embargo, va a depender de las características del equipo.
+- Se debe verificar la conectividad a la red antes de iniciar las pruebas.
+
+b) API
+- La respuesta del servidor al usar el endpoint indicado es 201.
+- Si el login fue correcto devuelvo un token.
+
+2. Conclusiones:
+
+a) Resultados
+- Se logró que el 95% de las solicitudes estén por debajo de 1.5 segundos.
+- Existió menos del 3% de error del total de solicitudes.
+- Adicional, se verificó que la respuesta obtenida sea un token.
+
+b) Incremento
+- Se realiza un incremento gradual para evitar sobrecargar el sistema.
+- Se realiza un descenso controlado para finalizar la prueba de forma ordenada.
+
+c) Datos
+- Se leyó correctamente el archivo CSV para la lectura de Datos.
+- Se seleccionó al azar a los usuarios del archivo para simular patrones reales.
+- Se contruyó correctamente el payload en formato JSON para realizar las solicitudes al API.
+
+Adicionalmente, el resultado se puede encontrar dentro de la carpeta "reporte" obtenido de la ejecución de la prueba.
